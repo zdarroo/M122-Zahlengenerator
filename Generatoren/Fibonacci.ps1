@@ -1,2 +1,2 @@
-# Fibonacci-Zahlenfolge-M122
+# Fibonacci-Zahlenfolge
 
